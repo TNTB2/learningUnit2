@@ -1,0 +1,10 @@
+/* Button styling */
+#themeBtn {
+    background-color: #2aab10;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+}

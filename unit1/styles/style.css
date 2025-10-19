@@ -1,0 +1,34 @@
+/* Slide 8: CSS linked to style the page */
+
+/* Base page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9; /* light background */
+    text-align: center;
+    margin: 40px;
+}
+
+/* Heading styled */
+h1 {
+    color: #107bab; /* Cape Town tech-inspired blue */
+}
+/* this is my css comment */
+/* Paragraph text styling */
+p {
+    color: #333;
+}
+
+/* Button styling */
+#themeBtn {
+    background-color: #107bab;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+#themeBtn:hover {
+    background-color: #0d5f87;
+}
